@@ -1,0 +1,24 @@
+name: check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Header SVGs are well-formed, small and self-contained
+        run: |
+          sudo apt-get install -y -qq libxml2-utils >/dev/null
+          for f in profile/assets/*.svg; do
+            xmllint --noout "$f"
+            size=$(wc -c < "$f")
+            echo "$f: $size bytes"
+            [ "$size" -lt 61440 ] || { echo "$f is over 60 KB"; exit 1; }
+            if grep -n -i -E '<script|foreignObject|xlink:href|href=|@import|url\(https?:' "$f"; then
+              echo "$f loads or runs something external"; exit 1
+            fi
+            grep -q 'prefers-reduced-motion' "$f" || { echo "$f has no reduced-motion rule"; exit 1; }
+          done

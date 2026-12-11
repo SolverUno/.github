@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in this SDK does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Never paste an API key. Sandbox keys (`uno_test_`) are fine to mention by prefix only.
+  - type: input
+    id: version
+    attributes:
+      label: SDK version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime and operating system
+      placeholder: Python 3.12 on Ubuntu 24.04
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The code you ran, what you expected and what you got. Include the error `code` and `requestId` if there is one.
+      render: text
+    validations:
+      required: true

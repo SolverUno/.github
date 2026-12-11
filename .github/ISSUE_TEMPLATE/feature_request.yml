@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest an improvement to this SDK.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like
+      description: The problem you want to solve and how the SDK could help.
+    validations:
+      required: true

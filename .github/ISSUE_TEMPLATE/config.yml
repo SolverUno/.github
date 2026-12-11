@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://solver.uno/en/docs
+    about: Guides, error codes and the API reference.
+  - name: Telegram
+    url: https://t.me/solveruno
+    about: News and questions about solver.uno.
+  - name: Report a security issue
+    url: https://solver.uno/en/contact
+    about: Please report security issues privately, not in a public issue.
