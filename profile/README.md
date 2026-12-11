@@ -43,4 +43,4 @@ Thin clients for the same API, with typed errors, retries with backoff and idemp
 
 ### Links
 
-[Website](https://solver.uno) · [Documentation](https://solver.uno/en/docs) · [API reference](https://solver.uno/en/docs/api) · [OpenAPI](https://solver.uno/openapi.json) · [Captcha types](https://solver.uno/en/captcha) · [Pricing](https://solver.uno/en/pricing) · [llms.txt](https://solver.uno/llms.txt) · [Telegram](https://t.me/solveruno)
+[Website](https://solver.uno) · [Documentation](https://solver.uno/en/docs) · [API reference](https://solver.uno/en/docs/api) · [OpenAPI](https://solver.uno/openapi.json) · [Captcha types](https://solver.uno/en/captcha) · [Pricing](https://solver.uno/en/pricing) · [llms.txt](https://solver.uno/llms.txt) · [agents.md](https://solver.uno/agents.md) · [Telegram](https://t.me/solveruno)
